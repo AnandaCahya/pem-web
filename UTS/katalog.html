@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/index.css">
+
+  <style>
+    form#pencarian {
+      padding: 1.25rem;
+    }
+
+    form#pencarian input,
+    form#pencarian select {
+      padding: 0.75rem 1rem;
+      border-radius: 30px;
+      border: none;
+      background-color: #C7CCDB;
+    }
+
+    form#pencarian input#nama {
+      width: 300px;
+    }
+
+    button {
+      background-color: #2A324B;
+    }
+
+    .coret {
+      text-decoration: line-through;
+    }
+  </style>
+</head>
+
+<body>
+  <table class="navbar">
+    <tr>
+      <td>
+        <a class="web-title">Ananda Alwaystech</a>
+      </td>
+      <td>
+        <a href="index.html">Beranda</a>
+        <a href="katalog.html">Katalog</a>
+        <a href="tentang.html">Tentang</a>
+      </td>
+      <td>
+        <a href="masuk.html">Masuk</a>
+      </td>
+    </tr>
+  </table>
+
+  <img style="width: 100%;" src="assets/img/promo.png" />
+
+  <h2 class="section-title">Product</h2>
+
+  <form action="" method="GET" id="pencarian">
+    <div class="search-bar">
+      <input type="search" name="nama" id="nama" placeholder="Cari nama, merek, atau tipe HP...">
+      <button type="submit">Cari</button>
+    </div>
+    <div class="filter-produk">
+      <select name="merek">
+        <option value="">Semua Merek</option>
+        <option value="apple">Apple</option>
+        <option value="samsung">Samsung</option>
+        <option value="xiaomi">Xiaomi</option>
+        <option value="oppo">OPPO</option>
+        <option value="vivo">Vivo</option>
+        <option value="infinix">Infinix</option>
+        <option value="zte">ZTE</option>
+      </select>
+      <select name="kategori">
+        <option value="">Semua Kategori</option>
+        <option value="gaming">Kamera</option>
+        <option value="gaming">Gaming</option>
+        <option value="flagship">Flagship</option>
+        <option value="midrange">Midrange</option>
+        <option value="entry-level">Entry Level</option>
+      </select>
+      <input type="number" name="harga_min" placeholder="Harga minimum" min="0">
+      <input type="number" name="harga_max" placeholder="Harga maksimum" min="0">
+      <select name="sort">
+        <option value="">Urutkan</option>
+        <option value="termurah">Harga Terendah</option>
+        <option value="termahal">Harga Tertinggi</option>
+        <option value="terbaru">Produk Terbaru</option>
+        <option value="terlama">Produk Terlama</option>
+        <option value="populer">Paling Populer</option>
+        <option value="rating">Rating Tertinggi</option>
+      </select>
+      <button type="submit">Terapkan Filter</button>
+      <button type="reset">Reset</button>
+    </div>
+  </form>
+
+  <table class="product">
+    <tr>
+      <td id="informasihp">
+        <div id="detailhp" align="center">
+          <img style="border-radius: 20px;" src="assets/img/devices/apple-iphone18-pro-max.jpg" />
+          <p class="nama-hp">Iphone 18 Pro Max 12GB/256GB</p>
+          <p class="harga-hp">Rp. 29.999.000</p>
+          <span class="promo">HOT SELLING!!</span>
+          <button class="btn-utama">Beli</button>
+        </div>
+      </td>
+      <td id="informasihp">
+        <div id="detailhp" align="center">
+          <img style="border-radius: 20px;" src="assets/img/devices/samsung-galaxy-s27-ultra-r.jpg" />
+          <p class="nama-hp">Samsung Galaxy S27 Ultra 12GB/256GB</p>
+          <p class="harga-hp">Rp. 29.999.000</p>
+          <span class="promo">PRE ORDER!!</span>
+          <button class="btn-utama">Beli</button>
+        </div>
+      </td>
+      <td id="informasihp">
+        <div id="detailhp" align="center">
+          <img style="border-radius: 20px;" src="assets/img/devices/vivo-x500-pro-max.jpg" />
+          <p class="nama-hp">Vivo X500 Pro Max 12GB/256GB</p>
+          <p class="harga-hp">Rp. 29.999.000</p>
+          <button class="btn-utama">Beli</button>
+        </div>
+      </td>
+      <td id="informasihp">
+        <div id="detailhp" align="center">
+          <img style="border-radius: 20px;" src="assets/img/devices/zte-nubia-red-magic-12-pro.jpg" />
+          <p class="nama-hp">ZTE Nubia Redmagic 12 Pro+ 12GB/256GB</p>
+          <p class="harga-hp">Rp. 16.399.000</p>
+          <button class="btn-utama">Beli</button>
+        </div>
+      </td>
+      <td id="informasihp">
+        <div id="detailhp" align="center">
+          <img style="border-radius: 20px;" src="assets/img/devices/vivo-iqoo-16.jpg" />
+          <p class="nama-hp">Vivo iQOO 16 12GB/256GB</p>
+          <p class="harga-hp">Rp. 16.199.000</p>
+          <button class="btn-utama">Beli</button>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td id="informasihp">
+        <div id="detailhp" align="center">
+          <img style="border-radius: 20px;" src="assets/img/devices/oppo-find-x10.jpg" />
+          <p class="nama-hp">OPPO Find X10 12GB/512GB</p>
+          <p class="harga-hp coret">Rp. 20.999.000</p>
+          <p class="harga-hp">Rp. 19.999.000</p>
+          <button class="btn-utama">Beli</button>
+        </div>
+      </td>
+    </tr>
+  </table>
+
+  <footer class="footer">
+    <table>
+      <tr>
+        <td>
+          <h2 style="padding: 2.25rem 3.25rem;">Ananda Alwaystech Store</h2>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="3">
+          <ul style="padding: 1.25rem 3.25rem;" id="kontak">
+            <li>Alamat: Jl. Soekarno Hatta No. 99, Malang, Jawa Timur</li>
+            <li>No HP: +628123456789</li>
+            <li>Email: support@alwaystechstore.com</li>
+            <li>Website: www.alwaystechstore.com</li>
+            <li>Jam Operasional: Senin - Sabtu, 08.00 - 21.00 WIB</li>
+            <li>Minggu & Hari Libur: 09.00 - 17.00 WIB</li>
+            <li>Layanan: Penjualan Smartphone, dan Aksesoris</li>
+            <li>Instagram: @alwaystech.store</li>
+          </ul>
+        </td>
+        <td>
+          <img style="width: 25%;" src="assets/img/sato3.png" alt="karakter animenya">
+        </td>
+      </tr>
+    </table>
+    <p style="padding: 1.25rem 3.25rem;">© 2026 Ananda Alwaystech Store. All Rights Reserved.</p>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/index.css">
+
+  <style>
+    form#masuk {
+      padding: 1.25rem;
+    }
+
+    form#masuk input,
+    form#masuk select {
+      padding: 0.75rem 1rem;
+      border-radius: 30px;
+      border: none;
+      background-color: #C7CCDB;
+    }
+
+    form#masuk {
+      width: 500px;
+    }
+
+    button {
+      background-color: #2A324B;
+    }
+
+    table {
+      padding-bottom: 1.5rem;
+    }
+
+    table td {
+      padding: 0.25rem;
+    }
+  </style>
+</head>
+
+<body>
+  <table class="navbar">
+    <tr>
+      <td>
+        <a class="web-title">Ananda Alwaystech</a>
+      </td>
+      <td>
+        <a href="index.html">Beranda</a>
+        <a href="katalog.html">Katalog</a>
+        <a href="tentang.html">Tentang</a>
+      </td>
+      <td>
+        <a href="masuk.html">Masuk</a>
+      </td>
+    </tr>
+  </table>
+
+  <div align="center">
+    <h2 class="section-title">Daftar</h2>
+
+    <form action="POST" id="masuk">
+      <table>
+        <tr>
+          <td><label>Username</label></td>
+          <td><input name="username" type="text" placeholder="ExampleName"></td>
+        </tr>
+        <tr>
+          <td><label>Email</label></td>
+          <td><input name="email" type="email" placeholder="example@gmail.com"></td>
+        </tr>
+        <tr>
+          <td><label>No. Telepon</label></td>
+          <td><input name="telpon" type="tel" placeholder="+628123456789"></td>
+        </tr>
+        <tr>
+          <td><label>Password</label></td>
+          <td><input name="password" type="password"></td>
+        </tr>
+      </table>
+      <p>Sudah punya akun member? <a style="color: #2A324B; padding: 0px;" href="masuk.html">Masuk</a></p>
+      <button type="submit">Masuk</button>
+    </form>
+  </div>
+</body>
+
+</html>

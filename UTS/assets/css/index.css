@@ -1,0 +1,75 @@
+    html,
+    body {
+      color: #101010;
+      background-color: #E1E5EE;
+      font-family: 'Ubuntu', sans-serif;
+      margin: 0px;
+    }
+
+    .web-title {
+      color: white;
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    .navbar {
+      width: 100%;
+      padding: 1.25rem 1.75rem;
+      background-color: #2A324B;
+    }
+
+    button, a {
+      color: white;
+      background-color: transparent;
+      border: none;
+      font-size: 1rem;
+      font-weight: 500;
+      padding: 0.75rem 1rem;
+      /* Jika diriku tidak salah ini satuannya py-3 dan px-4 */
+      margin-right: 0.75rem;
+      border-radius: 30px;
+      text-decoration: none;
+    }
+
+    .section-title {
+      padding: 1.25rem;
+    }
+
+    .product {
+      padding: 3.25rem 3.25rem;
+    }
+
+    #informasihp {
+      border-spacing: 2.25rem;
+    }
+
+    #detailhp {
+      padding: 10px 10px;
+    }
+
+    #detailhp p {
+      margin: 0.25rem 0.15rem;
+      text-align: center;
+    }
+
+    .btn-utama {
+      background-color: #767B91;
+    }
+
+    .promo {
+      border-radius: 30px;
+      padding: 0.5rem 0.75rem;
+      background-color: #F7C59F;
+    }
+
+    .footer {
+      width: 100%;
+      overflow: hidden;
+      padding: 0.15rem 0.75rem;
+      background-color: #2A324B;
+      color: white;
+    }
+
+    #kontak li {
+      padding: 0.25rem;
+    }

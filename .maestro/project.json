@@ -1,0 +1,42 @@
+{
+  "name": "pem-web",
+  "description": "Integrated Project Management workspace",
+  "schemaVersion": 2,
+  "tasks": [
+    {
+      "title": "UTS",
+      "description": "# Tugas UTS\nJadi besok tinggal presentasi aja nih?\n\nDikerjakan dengan AI bebas. Kategorinya adalah E-Commerce\n\n- Minimal 4 halaman HTML\n- Harus ada form, ndak boleh login saja\n- Temanya E-Commerce, E-Bussiness, Company Profile\n- Ndak boleh pakai framework",
+      "status": "todo",
+      "priority": "urgent",
+      "type": "task",
+      "startDate": "2026-11-09",
+      "dueDate": "2026-11-16",
+      "labels": [],
+      "components": [],
+      "codeLinks": [],
+      "subtasks": [],
+      "id": "MST-1",
+      "comments": [],
+      "activities": [
+        {
+          "id": "act-1794214475122",
+          "type": "created",
+          "description": "Task MST-1 created (UTS)",
+          "timestamp": 1794214475122
+        }
+      ],
+      "createdAt": 1794214475122,
+      "updatedAt": 1794217118399,
+      "branches": [],
+      "commitHashes": [],
+      "attachments": [],
+      "archived": false,
+      "customFields": {}
+    }
+  ],
+  "sprints": [],
+  "milestones": [],
+  "customFieldDefinitions": [],
+  "estimationUnit": "story_points",
+  "packageManager": "none"
+}
