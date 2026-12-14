@@ -13,9 +13,9 @@
   <script type="module" src="assets/js/bootstrap.bundle.js"></script>
 
   <section id="menu">
-    <nav class="navbar md:navbar-expand bg-primary">
+    <nav class="navbar md:navbar-expand">
       <div class="container-fluid">
-        <a class="navbar-brand" href="#">Dark navbar</a>
+        <a class="navbar-brand" href="#">Ananda Alwaystech</a>
         <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDarkDrawer"
           aria-controls="navbarDarkDrawer" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon" aria-hidden="true"></span>
@@ -28,24 +28,10 @@
           <div class="drawer-body mb-2 md:mb-0">
             <ul class="nav navbar-nav me-auto">
               <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                <a class="nav-link active" aria-current="page" href="#promo">Home</a>
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="#">Link</a>
-              </li>
-              <li class="nav-item">
-                <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
-                  Menu
-                </button>
-                <div class="menu">
-                  <a class="menu-item" href="#">Action</a>
-                  <a class="menu-item" href="#">Another action</a>
-                  <hr class="menu-divider">
-                  <a class="menu-item" href="#">Something else here</a>
-                </div>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
               </li>
             </ul>
             <form class="hstack gap-2" role="search">
@@ -62,21 +48,70 @@
     </nav>
   </section>
 
-  <section id="home">
-    <div class="card">
-      <div class="card-body">
-        <div class="fs-xl">Toko Cat Pak Nanda</div>
+  <section id="promo">
+    <div id="carouselStackedBottom" class="carousel scroll" data-bs-autoplay="true"
+      style="--bs-carousel-items-peek: 3rem; --bs-carousel-items-gap: 1rem;">
+      <div class="carousel-inner rounded-5">
+        <div class="carousel-item active">
+          <img src="assets/img/promo/hpgaming.png" class="d-block w-100" alt="Hp dengan spesifikasi untuk game"
+            data-bs-interval="4000">
+        </div>
+        <div class="carousel-item">
+          <img src="assets/img/promo/hpkamera.png" class="d-block w-100" alt="Hp dengan kamera yang bagus"
+            data-bs-interval="4000">
+        </div>
+        <div class="carousel-item">
+          <img src="assets/img/promo/promo.png" class="d-block w-100" alt="Promo Berhadiah" data-bs-interval="4000">
+        </div>
+      </div>
+      <div class="d-flex justify-content-between align-items-center">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="0" class="active"
+            aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="1"
+            aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="2"
+            aria-label="Slide 3"></button>
+        </div>
+        <div>
+          <button class="btn-icon btn-sm carousel-control-play-pause" type="button"
+            data-bs-target="#carouselExampleAutoplaying" aria-label="Pause" data-bs-pause-label="Pause"
+            data-bs-play-label="Play">
+            <span class="carousel-icon-pause" aria-hidden="true"></span>
+            <span class="carousel-icon-play" aria-hidden="true"></span>
+          </button>
+          <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="prev">
+            <span class="carousel-icon-prev" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="next">
+            <span class="carousel-icon-next" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="kontak">
+  <section id="products" style="display: grid; grid-column: 1;">
+    <div class="row">
+      <div class="col">
+        <section class="card" style="max-width: 320px">
+          <img src="assets/img/devices/apple-iphone18-pro-max.jpg" style="width: 12rem; border-radius: 1.25rem;" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h4 class="card-title">Card title</h4>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+          </div>
+        </section>
+      </div>
+    </div>
 
   </section>
 
-  <section id="footer">
-
-  </section>
 
 </body>
 
